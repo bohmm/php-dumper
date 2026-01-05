@@ -1,0 +1,24 @@
+{
+    "name": "bohmm/php-dumper",
+    "description": "A simple tool for displaying pretty, colorful and clear formatted PHP variables.",
+    "keywords": ["dumper", "php", "var_dump", "print_r"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Martin Böhm",
+            "email": "bohm.martin@email.cz"
+        }
+    ],
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bohmm\\PhpDumper\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    }
+}
